@@ -26,40 +26,37 @@ const portfolioConfig = {
                 category: "Frontend",
                 items: [
                     "Angular",
-                    "TypeScript",
                     "JavaScript (ES6+)",
-                    "HTML5 / CSS3 / SCSS",
-                    "RxJS"
+                    "HTML5 / CSS3 / SCSS"
                 ]
             },
             {
                 category: "Backend",
                 items: [
-                    "Java (8/11/17)",
-                    "Spring Boot",
-                    "Spring Security / OAuth2 / JWT",
-                    "REST APIs",
-                    "Microservices Architecture",
-                    "Hibernate / JPA",
-                    "MyBatis / JDBC"
+                    "Java",
+                    "Spring",
+                    "REST / SOAP APIs",
+                    "Microservices",
+                    "Hibernate",
+                    "JPA",
+                    "MyBatis"
                 ]
             },
             {
                 category: "Database",
                 items: [
-                    "Oracle (12c/19c)",
-                    "PostgreSQL",
-                    "SQL Optimization / Tuning",
-                    "PL/SQL"
+                    "Oracle",
+                    "PostgreSQL"
                 ]
             },
             {
                 category: "Testing & Quality",
                 items: [
-                    "Playwright / MCP",
-                    "Cucumber / Gherkin (BDD)",
+                    "Cucumber (BDD)",
                     "JUnit / Mockito",
-                    "SonarQube / Fortify / Nexus IQ"
+                    "SonarQube",
+                    "Fortify",
+                    "Nexus IQ"
                 ]
             }
         ],
@@ -67,50 +64,21 @@ const portfolioConfig = {
             {
                 category: "Cloud & DevOps",
                 items: [
-                    "AWS (EC2, S3, RDS, ECS, Lambda, CloudWatch)",
-                    "Docker / Docker Compose",
-                    "Jenkins (CI/CD Pipelines)",
+                    "AWS",
+                    "Docker",
+                    "Jenkins (CI/CD)",
                     "GitHub Actions",
-                    "Linux Administration / Bash",
-                    "Terraform (Basics)",
-                    "NGINX / Application Monitoring"
-                ]
-            },
-            {
-                category: "Backend (Additional)",
-                items: [
-                    "Spring Cloud / Spring Data JPA",
-                    "Apache Kafka / Message Queues",
-                    "SOAP APIs"
-                ]
-            },
-            {
-                category: "Database (Additional)",
-                items: [
-                    "MySQL",
-                    "Flyway / Liquibase",
-                    "HikariCP / Connection Pooling"
+                    "Linux"
                 ]
             },
             {
                 category: "Tools & Platforms",
                 items: [
-                    "Git / Git Flow / GitHub / Bitbucket",
-                    "JIRA / Confluence / ServiceNow",
-                    "VS Code / IntelliJ IDEA / STS",
-                    "Maven / Gradle",
-                    "Swagger / OpenAPI"
-                ]
-            },
-            {
-                category: "Architecture & Patterns",
-                items: [
-                    "Microservices Design",
-                    "Domain-Driven Design (DDD)",
-                    "Event-Driven Architecture",
-                    "Clean Architecture / SOLID / GoF Patterns",
-                    "Circuit Breaker (Resilience4j)",
-                    "API Gateway Pattern"
+                    "Git",
+                    "JIRA",
+                    "Confluence",
+                    "ServiceNow",
+                    "Swagger"
                 ]
             }
         ],
@@ -119,9 +87,9 @@ const portfolioConfig = {
                 category: "Mobile & IoT",
                 items: [
                     "Android (Kotlin / Java)",
-                    "Raspberry Pi / ESP32 (GPIO, Python)",
-                    "USB UART / Serial / I2C / SPI",
-                    "Arduino Integration",
+                    "Raspberry Pi / ESP32",
+                    "UART / I2C / SPI",
+                    "Arduino",
                     "MQTT / Modbus / BLE"
                 ]
             },
@@ -129,37 +97,27 @@ const portfolioConfig = {
                 category: "Real-time & Streaming",
                 items: [
                     "WebRTC",
-                    "Firebase Realtime / FCM",
-                    "WebSockets / SSE / gRPC",
-                    "State Machine Design",
-                    "Distributed Systems Concepts"
+                    "Firebase",
+                    "Distributed Systems"
                 ]
             },
             {
                 category: "AI / Computer Vision",
                 items: [
-                    "TensorFlow Lite / Keras (Basics)",
+                    "TensorFlow Lite",
                     "CameraX / MediaPipe / ML Kit",
-                    "On-device ML Inference",
-                    "OpenCV (Android/Python)",
+                    "On-device ML",
+                    "OpenCV",
                     "Model Quantization"
                 ]
             },
             {
-                category: "CAD & Digital Fabrication",
+                category: "CAD & Fabrication",
                 items: [
-                    "Fusion 360 / 3D CAD (Parametric)",
-                    "3D Printing (FDM/SLA) / Prototype Design",
-                    "PCB Design Basics (KiCad)",
-                    "Mechanical Enclosure Design / DFM"
-                ]
-            },
-            {
-                category: "Security & Compliance",
-                items: [
-                    "SAMA / Banking Regulatory Compliance",
-                    "AES / RSA / PKI / Secure Boot",
-                    "GDPR / PCI-DSS Awareness"
+                    "Fusion 360 (Parametric CAD)",
+                    "3D Printing (FDM/SLA)",
+                    "PCB Design (KiCad)",
+                    "Enclosure Design / DFM"
                 ]
             }
         ]
@@ -171,11 +129,11 @@ const portfolioConfig = {
             role: "Software Engineer",
             company: "Synechron Technologies",
             client: "BNP Paribas",
-            domain: "Core Banking & Regulatory Systems (SAMA Integration)",
+            domain: "Core Banking",
             period: "Oct 2024 – Present",
             location: "Chennai, India",
             highlights: [
-                "MEA Core Banking Application Repatriation (Bahrain → Saudi Arabia): Traveled to Bahrain for Knowledge Transfer (KT) on 6 core banking applications; led repatriation/migration of all applications from Bahrain to KSA driven by SAMA (Saudi Central Bank) regulatory compliance — on-premise only (no cloud permitted due to security constraints); designed and implemented new regulatory services mandated by the Central Bank of Saudi Arabia; managed end-to-end migration: data validation, service reconfiguration, post-migration stabilization, compliance sign-off",
+                "MEA Core Banking Application Repatriation (Bahrain → Saudi Arabia): Traveled to Bahrain for Knowledge Transfer (KT) on 6 core banking applications; led repatriation/migration of all applications from Bahrain to KSA. Designed and implemented new regulatory services mandated by the Central Bank of Saudi Arabia; managed end-to-end migration: data validation, service reconfiguration, post-migration stabilization, compliance sign-off.",
                 "AI-Driven Test Automation Platform (Major Achievement): Built Playwright Automation Tester with MCP Integration — Playwright accesses application test URLs, pulls source code from Bitbucket via MCP (Model Context Protocol), and executes tests based on natural-language scenarios with zero manual code written; enables Business Analysts to perform bulk regression testing without engineering dependency; reduces test creation time from days to minutes",
                 "End-to-End API Testing Application: Developed AI-assisted API test suite for core banking APIs requiring massive mock service ecosystems; used AI to auto-generate and maintain 100+ mock services for downstream dependencies; achieved comprehensive coverage across complex transaction flows (funds transfer, regulatory reporting, customer onboarding)",
                 "Vulnerability Management & Security: Remediated Critical/High vulnerabilities using Fortify (SAST) and Nexus IQ (DAST) on internal Java frameworks; implemented secure coding practices aligned with banking regulatory standards",
@@ -228,7 +186,7 @@ const portfolioConfig = {
         {
             title: "IE → Chrome Migration & Data Encryption",
             description: "Facilitated migration of legacy Internet Explorer-only applications to Google Chrome during IE sunset. Implemented file encryption and data protection measures (AES, key management) for confidential applications ensuring security compliance and zero data breaches.",
-            technologies: ["Angular", "Polyfills", "Browser APIs", "Java Cryptography", "AES", "Key Management"],
+            technologies: ["JSP", "HTML", "CSS"],
             link: "#"
         }
     ],
@@ -238,7 +196,7 @@ const portfolioConfig = {
         {
             type: "award",
             title: "Star Award (×2)",
-            issuer: "Business Unit Head, Synechron",
+            issuer: "Business Unit Head, Capgemini",
             details: [
                 "Resolving Critical Vulnerability on Internal Java Framework",
                 "Implementing Critical Business Functionality in Short Timeline"

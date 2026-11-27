@@ -338,14 +338,12 @@ body {
     background: var(--card-bg);
     border: 1px solid var(--card-border);
     border-radius: 10px;
-    box-shadow: 0 1px 3px var(--card-shadow);
+    padding: 1.1em;
     transition: all 0.25s ease;
     display: flex;
     flex-direction: column;
-    padding: 1.1em;
     gap: 0.7em;
     position: relative;
-    overflow: hidden;
 }
 
 .project-style-card::before {
@@ -361,7 +359,7 @@ body {
 }
 
 .project-style-card:hover {
-    box-shadow: 0 8px 24px var(--hover-shadow), 0 2px 8px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 24px var(--hover-shadow);
     border-color: var(--accent-primary);
     transform: translateY(-2px);
 }
@@ -371,7 +369,7 @@ body {
 }
 
 .skill-card-header {
-    margin-bottom: 0.2em;
+    margin-bottom: 0.6em;
 }
 
 .skill-card-header h4 {
@@ -436,16 +434,6 @@ body {
     gap: 1em;
 }
 
-.award-card {
-    transition: all 0.2s ease;
-}
-
-.award-card:hover {
-    border-color: var(--text-secondary);
-    box-shadow: 0 2px 6px var(--hover-shadow);
-    transform: translateY(-2px);
-}
-
 /* Experience submeta */
 .experience-submeta {
     color: var(--text-secondary) !important;
@@ -486,7 +474,6 @@ body {
     background: var(--card-bg);
     padding: 1.1em;
     border-radius: 10px;
-    box-shadow: 0 1px 3px var(--card-shadow);
     border: 1px solid var(--card-border);
     transition: all 0.25s ease;
     margin-bottom: 1em;
@@ -495,29 +482,23 @@ body {
 .experience-card::before {
     content: '';
     position: absolute;
-    left: -2.5em;
-    top: 1.5em;
-    width: 14px;
-    height: 14px;
-    background: var(--accent-primary);
-    border: 3px solid var(--bg-primary);
-    border-radius: 50%;
-    box-shadow: 0 0 0 2px var(--accent-primary);
-    display: block;
-    z-index: 1;
-    transition: all 0.25s ease;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+    opacity: 0;
+    transition: opacity 0.25s ease;
 }
 
 .experience-card:hover {
-    box-shadow: 0 8px 24px var(--hover-shadow), 0 2px 8px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 24px var(--hover-shadow);
     border-color: var(--accent-primary);
-    transform: translateX(4px);
+    transform: translateY(-2px);
 }
 
 .experience-card:hover::before {
-    background: var(--accent-secondary);
-    box-shadow: 0 0 0 4px var(--accent-primary-dim);
-    transform: scale(1.1);
+    opacity: 1;
 }
 
 .experience-header {
@@ -570,13 +551,11 @@ body {
     background: var(--card-bg);
     padding: 1.1em;
     border-radius: 10px;
-    box-shadow: 0 1px 3px var(--card-shadow);
+    border: 1px solid var(--card-border);
     transition: all 0.25s ease;
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--card-border);
     position: relative;
-    overflow: hidden;
 }
 
 .project-card::before {
@@ -592,7 +571,7 @@ body {
 }
 
 .project-card:hover {
-    box-shadow: 0 8px 24px var(--hover-shadow), 0 2px 8px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 24px var(--hover-shadow);
     border-color: var(--accent-primary);
     transform: translateY(-2px);
 }
@@ -772,9 +751,9 @@ body {
 
 #independent .subsection h3 {
     color: var(--accent-warm);
-    position: relative;
-    padding-left: 1em;
-    border-left: 3px solid var(--accent-warm);
+    font-weight: 700;
+    margin-bottom: 1.2em;
+    letter-spacing: -0.02em;
 }
 
 #independent .experience-grid::before {
@@ -782,13 +761,19 @@ body {
 }
 
 #independent .experience-card::before {
-    background: var(--accent-warm);
-    box-shadow: 0 0 0 2px var(--accent-warm);
+    background: linear-gradient(90deg, var(--accent-warm), #fbbf24);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+#independent .experience-card:hover {
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.15);
+    border-color: var(--accent-warm);
+    transform: translateY(-2px);
 }
 
 #independent .experience-card:hover::before {
-    background: #fbbf24;
-    box-shadow: 0 0 0 4px var(--accent-warm-dim);
+    opacity: 1;
 }
 
 #independent .experience-card li::before {
@@ -801,11 +786,18 @@ body {
 
 #independent .project-card::before {
     background: linear-gradient(90deg, var(--accent-warm), #fbbf24);
+    opacity: 0;
+    transition: opacity 0.25s ease;
 }
 
 #independent .project-card:hover {
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.15);
     border-color: var(--accent-warm);
-    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.15), 0 2px 8px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+#independent .project-card:hover::before {
+    opacity: 1;
 }
 
 #independent .tag {
@@ -840,7 +832,6 @@ body {
     padding: 1.1em;
     transition: all 0.25s ease;
     position: relative;
-    overflow: hidden;
 }
 
 .award-card::before {
