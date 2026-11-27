@@ -351,18 +351,11 @@ function renderContact() {
 
     const emailLink = document.createElement('a');
     emailLink.href = `mailto:${portfolioConfig.contact.email}`;
-    emailLink.className = 'contact-btn';
+    emailLink.className = 'contact-btn primary';
     emailLink.textContent = 'Email Me';
     contactLinksContainer.appendChild(emailLink);
 
-    if (portfolioConfig.contact.phone) {
-        const phoneLink = document.createElement('a');
-        phoneLink.href = `tel:${portfolioConfig.contact.phone.replace(/\s+/g, '')}`;
-        phoneLink.className = 'contact-btn secondary';
-        phoneLink.textContent = 'Call';
-        contactLinksContainer.appendChild(phoneLink);
-    }
-
+    
     if (portfolioConfig.contact.github) {
         const githubLink = document.createElement('a');
         githubLink.href = portfolioConfig.contact.github;
