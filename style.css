@@ -80,7 +80,7 @@ body {
 .name {
     font-size: 3em;
     font-weight: 600;
-    margin-bottom: 0.3em;
+    margin-bottom: 0.2em;
     letter-spacing: -0.3px;
     line-height: 1.2;
 }
@@ -90,6 +90,14 @@ body {
     font-weight: 400;
     color: var(--text-secondary);
     line-height: 1.5;
+}
+
+.tagline {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: var(--accent-primary);
+    line-height: 1.5;
+    margin-top: 0.4em;
 }
 
 /* Navigation Bar */
@@ -128,6 +136,11 @@ body {
     color: var(--accent-primary);
     border-bottom-color: var(--accent-primary);
     background-color: transparent;
+}
+
+.navbar a.active {
+    color: var(--accent-primary);
+    border-bottom-color: var(--accent-primary);
 }
 
 .theme-toggle {
@@ -185,10 +198,36 @@ body {
     display: none;
 }
 
-/* Skills Section */
+/* 4. PROFICIENCY GROUPS - Vertical stacking */
+.proficiency-groups-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5em;
+}
+
+.proficiency-group {
+    margin-bottom: 0;
+}
+
+.proficiency-group:last-child {
+    margin-bottom: 0;
+}
+
+.proficiency-group-title {
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1em;
+    padding-left: 1em;
+    border-left: 3px solid;
+    letter-spacing: -0.2px;
+}
+
+
+/* 5. SKILL CARDS - PROJECT CARD STYLE */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.2em;
 }
 
@@ -198,58 +237,105 @@ body {
     }
 }
 
-.skill-card {
+/* Project-style skill card */
+.project-style-card {
     background: var(--card-bg);
-    padding: 1.2em;
-    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
     box-shadow: 0 1px 3px var(--card-shadow);
     transition: all 0.2s ease;
-    border: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
-    gap: 0.6em;
+    padding: 1.2em;
+    gap: 0.8em;
 }
 
-.skill-card:hover {
+.project-style-card:hover {
     box-shadow: 0 2px 6px var(--hover-shadow);
     border-color: var(--text-secondary);
     transform: none;
 }
 
-.skill-card h3 {
+.skill-card-header {
+    margin-bottom: 0.4em;
+}
+
+.skill-card-header h4 {
     color: var(--text-primary);
-    margin-bottom: 0.8em;
     font-size: 1em;
     font-weight: 600;
     letter-spacing: -0.2px;
+    margin: 0;
 }
 
-.skills-flow {
+/* Reuse project tech-tags and tag styles */
+.project-style-card .tech-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6em;
-    align-content: flex-start;
-    overflow: hidden;
+    gap: 0.5em;
+    margin-bottom: 0;
 }
 
-.skill-item {
-    display: inline-block;
+.project-style-card .tag {
     background-color: var(--bg-secondary);
     color: var(--text-secondary);
-    padding: 0.4em 0.9em;
-    border-radius: 20px;
-    font-size: 0.9em;
+    padding: 0.3em 0.8em;
+    border-radius: 4px;
+    font-size: 0.8em;
     font-weight: 500;
     border: 1px solid var(--border-color);
     transition: all 0.2s ease;
-    flex-shrink: 0;
 }
 
-.skill-item:hover {
+.project-style-card .tag:hover {
     background-color: var(--border-color);
     color: var(--text-primary);
-    transform: translateY(-2px);
-    box-shadow: 0 2px 4px var(--card-shadow);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .top-skills-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8em;
+    }
+
+    .top-skills-label {
+        width: 100%;
+    }
+
+    .top-skills-list {
+        width: 100%;
+    }
+
+    .proficiency-group-title {
+        font-size: 0.95em;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .top-skills-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8em;
+    }
+
+    .top-skills-label {
+        width: 100%;
+    }
+
+    .top-skills-list {
+        width: 100%;
+    }
+
+    .proficiency-group-title {
+        font-size: 0.95em;
+    }
 }
 
 /* Projects Section */
@@ -257,6 +343,54 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.2em;
+}
+
+/* Subsections */
+.subsection {
+    margin-top: 2.5em;
+    padding-top: 2em;
+    border-top: 1px solid var(--border-color);
+}
+
+.subsection h3 {
+    font-size: 1.2em;
+    margin-bottom: 1.2em;
+    color: var(--text-primary);
+    font-weight: 600;
+    letter-spacing: -0.2px;
+}
+
+/* Awards & Certifications Grid */
+.awards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1em;
+}
+
+.award-card {
+    transition: all 0.2s ease;
+}
+
+.award-card:hover {
+    border-color: var(--text-secondary);
+    box-shadow: 0 2px 6px var(--hover-shadow);
+    transform: translateY(-2px);
+}
+
+/* Experience submeta */
+.experience-submeta {
+    color: var(--text-secondary) !important;
+    font-size: 0.85em !important;
+    margin: 0.3em 0 0.8em !important;
+}
+
+/* Section intro for hardware */
+.section-intro {
+    max-width: 720px;
+    margin: -0.8em 0 1.5em;
+    color: var(--text-secondary);
+    font-size: 0.95em;
+    line-height: 1.6;
 }
 
 .experience-grid {

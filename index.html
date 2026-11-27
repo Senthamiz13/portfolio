@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Senthamizhan M | Full Stack Engineer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,6 +13,7 @@
             <div class="hero-text">
                 <h1 class="name" id="heroName"></h1>
                 <p class="profession" id="heroProfession"></p>
+                <p class="tagline" id="heroTagline"></p>
             </div>
         </div>
     </header>
@@ -23,6 +24,7 @@
             <a href="#skills">Skills</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
+            <a href="#independent">Independent Projects</a>
             <a href="#contact">Contact</a>
         </div>
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
@@ -36,16 +38,38 @@
         <div class="skills-grid" id="skillsContainer"></div>
     </section>
 
-    <!-- Work Experience Section -->
+    <!-- Professional Experience Section -->
     <section id="experience" class="section experience-section">
-        <h2>Work Experience</h2>
+        <h2>Experience</h2>
         <div class="experience-grid" id="experienceContainer"></div>
+
+        <!-- Awards & Certifications -->
+        <div class="subsection" id="awardsCerts">
+            <h3>Awards & Certifications</h3>
+            <div class="awards-grid" id="awardsContainer"></div>
+        </div>
     </section>
 
-    <!-- Featured Projects Section -->
+    <!-- Professional Projects Section -->
     <section id="projects" class="section projects-section">
         <h2>Projects</h2>
         <div class="projects-grid" id="projectsContainer"></div>
+    </section>
+
+    <!-- Independent Projects Section -->
+    <section id="independent" class="section breadth-section">
+        <h2>Independent Projects</h2>
+        <p class="section-intro" id="breadthIntro"></p>
+
+        <div class="subsection">
+            <h3>Lab & Experiments</h3>
+            <div class="experience-grid" id="breadthExperienceContainer"></div>
+        </div>
+
+        <div class="subsection">
+            <h3>Showcase Projects</h3>
+            <div class="projects-grid" id="breadthProjectsContainer"></div>
+        </div>
     </section>
 
     <!-- Contact Section -->
