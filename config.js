@@ -2,6 +2,7 @@ const portfolioConfig = {
     // Personal Information
     name: "Senthamizhan M",
     profession: "",
+    heroBadge: "PORTFOLIO",
     tagline: "Full Stack Software Engineer for banking systems · Electronics & IoT / Hardware hobbyist",
 
     // Skills Section - Recruiter Optimized (Clean, No Scores)

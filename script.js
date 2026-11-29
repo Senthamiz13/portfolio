@@ -55,6 +55,13 @@ function renderPortfolio() {
 
 // Render hero section
 function renderHero() {
+    const badgeEl = document.getElementById('heroBadge');
+    if (portfolioConfig.heroBadge) {
+        badgeEl.textContent = portfolioConfig.heroBadge;
+        badgeEl.style.display = 'inline-block';
+    } else {
+        badgeEl.style.display = 'none';
+    }
     document.getElementById('heroName').textContent = portfolioConfig.name;
     const professionEl = document.getElementById('heroProfession');
     if (portfolioConfig.profession) {
