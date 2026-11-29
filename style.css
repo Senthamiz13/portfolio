@@ -913,6 +913,48 @@ footer {
 }
 
 /* ============================================================
+   SCROLL TO TOP BUTTON
+   ============================================================ */
+
+#scrollTopBtn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 48px;
+    height: 48px;
+    background: var(--color-orange);
+    color: var(--color-white);
+    border: var(--brutalist-border);
+    border-radius: var(--radius);
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-main);
+    z-index: 1000;
+    line-height: 1;
+}
+
+#scrollTopBtn.show {
+    display: flex;
+}
+
+#scrollTopBtn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--color-black);
+    background: var(--color-black);
+    color: var(--color-orange);
+}
+
+#scrollTopBtn:active {
+    transform: translate(0, 0);
+    box-shadow: 0px 0px 0 var(--color-black);
+}
+
+/* ============================================================
    RESPONSIVE DESIGN
    ============================================================ */
 
@@ -956,6 +998,7 @@ footer {
 
     .navbar {
         padding: 0.7em 1.5em;
+        position: static;
         flex-direction: column;
         gap: 0.8em;
         align-items: stretch;
@@ -989,14 +1032,17 @@ footer {
     }
 
     .section h2 {
-        font-size: 1.4em;
-        margin-bottom: 1.25em;
-        border-width: 3px;
+        font-size: 1.1em;
+        margin-bottom: 0.6em;
+        padding-bottom: 0.2em;
+        border-width: 2px;
+        display: inline;
+        letter-spacing: 0.5px;
     }
 
     .skills-grid {
         grid-template-columns: 1fr;
-        gap: 1em;
+        gap: 0.6em;
     }
 
     .projects-grid {
@@ -1025,29 +1071,38 @@ footer {
     }
 
     .proficiency-groups-container {
-        gap: 1.75em;
+        gap: 1.25em;
     }
 
     .proficiency-group-title {
-        font-size: 0.85em;
-        padding: 4px 10px;
+        font-size: 0.8em;
+        padding: 3px 8px;
     }
 
     .project-style-card,
     .project-card,
     .experience-card,
     .award-card {
-        padding: 1.25em;
-        margin-bottom: 1em;
-    }
-
-    .tech-tags {
+        padding: 0.8em;
+        margin-bottom: 0.7em;
         gap: 0.5em;
     }
 
-    .tag {
-        padding: 0.25em 0.6em;
-        font-size: 0.7em;
+    .skill-card-header {
+        margin-bottom: 0.4em;
+    }
+
+    .skill-card-header h4 {
+        font-size: 0.9em;
+    }
+
+    .project-style-card .tech-tags {
+        gap: 0.3em;
+    }
+
+    .project-style-card .tag {
+        padding: 0.2em 0.5em;
+        font-size: 0.65em;
     }
 
     .project-link {
@@ -1097,6 +1152,7 @@ footer {
 
     .navbar {
         padding: 0.6em 1em;
+        position: static;
         gap: 0.6em;
     }
 
@@ -1114,8 +1170,11 @@ footer {
     }
 
     .section h2 {
-        font-size: 1.3em;
-        margin-bottom: 1em;
+        font-size: 1em;
+        margin-bottom: 0.5em;
+        padding-bottom: 0.2em;
+        border-width: 2px;
+        display: inline;
     }
 
     .project-style-card,

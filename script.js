@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderPortfolio();
     setupSmoothScrolling();
     setupScrollAnimations();
+    setupScrollToTop();
 });
 
 // Initialize theme from localStorage or default to dark mode
@@ -398,4 +399,22 @@ function setupSmoothScrolling() {
 // Add scroll animation for cards
 function setupScrollAnimations() {
     // Scroll animations disabled for minimalist portfolio design
+}
+
+// Scroll to Top Button
+function setupScrollToTop() {
+    const btn = document.getElementById('scrollTopBtn');
+    if (!btn) return;
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            btn.classList.add('show');
+        } else {
+            btn.classList.remove('show');
+        }
+    });
+
+    btn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 }
