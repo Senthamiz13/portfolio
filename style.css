@@ -932,117 +932,213 @@ footer {
         text-align: center;
     }
 
+    .hero-badge {
+        font-size: 12px;
+        padding: 6px 16px;
+        margin-bottom: 16px;
+    }
+
     .name {
         font-size: 2.5em;
+        line-height: 1.1;
     }
 
     .profession {
         font-size: 1.1em;
         display: block;
+        max-width: none;
     }
 
     .tagline {
-        font-size: 1em;
-    }
-
-    .nav-links {
-        gap: 1.2em;
-    }
-
-    .navbar a {
-        padding: 0.4em 0;
-        font-size: 0.9em;
+        font-size: 0.95em;
+        margin-bottom: 16px;
     }
 
     .navbar {
         padding: 0.7em 1.5em;
         flex-direction: column;
-        gap: 1em;
+        gap: 0.8em;
+        align-items: stretch;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.6em;
+        width: 100%;
+    }
+
+    .navbar a {
+        display: block;
+        padding: 0.7em 0;
+        font-size: 0.95em;
+        text-align: center;
+        border-bottom: var(--brutalist-border);
+        box-shadow: var(--shadow-hover);
+    }
+
+    .navbar a:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 4px 4px 0 var(--color-black);
     }
 
     .section {
-        padding: 2.5em 1.5em;
+        padding: 2em 1.25em;
+        margin: 0;
+        border-left: none;
+        border-right: none;
     }
 
     .section h2 {
-        font-size: 1.6em;
-        margin-bottom: 1.5em;
+        font-size: 1.4em;
+        margin-bottom: 1.25em;
+        border-width: 3px;
     }
 
     .skills-grid {
         grid-template-columns: 1fr;
+        gap: 1em;
     }
 
     .projects-grid {
         grid-template-columns: 1fr;
+        gap: 1em;
+    }
+
+    .experience-grid {
+        padding-left: 2em;
+    }
+
+    .experience-grid::before {
+        left: 0.5em;
     }
 
     .contact-links {
         flex-direction: column;
+        gap: 0.75em;
     }
 
     .contact-btn {
         width: 100%;
         justify-content: center;
+        padding: 0.85em 1.5em;
+        min-height: 48px;
     }
 
     .proficiency-groups-container {
-        gap: 2em;
+        gap: 1.75em;
     }
 
     .proficiency-group-title {
-        font-size: 0.95em;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero {
-        padding: 2.5em 1em;
-    }
-
-    .hero-content {
-        gap: 1.2em;
-    }
-
-    .name {
-        font-size: 2em;
-    }
-
-    .tagline {
-        font-size: 0.95em;
-    }
-
-    .nav-links {
-        gap: 0.6em;
-    }
-
-    .navbar a {
-        padding: 0.3em 0;
         font-size: 0.85em;
-    }
-
-    .navbar {
-        padding: 0.6em 1em;
-    }
-
-    .section {
-        padding: 2em 1em;
-    }
-
-    .section h2 {
-        font-size: 1.4em;
-        margin-bottom: 1.2em;
+        padding: 4px 10px;
     }
 
     .project-style-card,
     .project-card,
     .experience-card,
     .award-card {
-        padding: 1.2em;
+        padding: 1.25em;
+        margin-bottom: 1em;
+    }
+
+    .tech-tags {
+        gap: 0.5em;
+    }
+
+    .tag {
+        padding: 0.25em 0.6em;
+        font-size: 0.7em;
+    }
+
+    .project-link {
+        padding: 4px 10px;
+        font-size: 0.85em;
+        min-height: 32px;
+    }
+
+    .subsection {
+        margin-top: 2em;
+        padding-top: 1.5em;
+    }
+
+    .subsection h3 {
+        font-size: 1.1em;
+        margin-bottom: 1em;
+    }
+
+    .section-intro {
+        margin: -0.5em 0 1em;
+        padding: 10px 14px;
+        font-size: 0.9em;
+    }
+
+    footer {
+        padding: 1.5em 1em;
+        font-size: 0.8em;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 2em 1em;
+    }
+
+    .hero-content {
+        gap: 1em;
+    }
+
+    .name {
+        font-size: 1.9em;
+    }
+
+    .tagline {
+        font-size: 0.85em;
+    }
+
+    .navbar {
+        padding: 0.6em 1em;
+        gap: 0.6em;
+    }
+
+    .nav-links {
+        gap: 0.5em;
+    }
+
+    .navbar a {
+        padding: 0.6em 0;
+        font-size: 0.85em;
+    }
+
+    .section {
+        padding: 1.5em 1em;
+    }
+
+    .section h2 {
+        font-size: 1.3em;
+        margin-bottom: 1em;
+    }
+
+    .project-style-card,
+    .project-card,
+    .experience-card,
+    .award-card {
+        padding: 1em;
     }
 
     .contact-btn {
-        padding: 0.7em 1.2em;
-        font-size: 0.85em;
+        padding: 0.8em 1.2em;
+        font-size: 0.8em;
+    }
+
+    .skill-card-header h4 {
+        font-size: 0.9em;
+    }
+
+    .experience-card h3 {
+        font-size: 1em;
+    }
+
+    .project-card h3 {
+        font-size: 1em;
     }
 }

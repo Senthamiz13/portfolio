@@ -6,7 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
     renderPortfolio();
     setupSmoothScrolling();
     setupScrollAnimations();
-    setupThemeToggle();
 });
 
 // Initialize theme from localStorage or default to dark mode
@@ -21,25 +20,14 @@ function setTheme(theme) {
     if (theme === 'light') {
         html.classList.add('theme-light');
         localStorage.setItem('portfolioTheme', 'light');
-        document.getElementById('themeToggle').querySelector('.theme-icon').textContent = '☀️';
     } else {
         html.classList.remove('theme-light');
         localStorage.setItem('portfolioTheme', 'dark');
-        document.getElementById('themeToggle').querySelector('.theme-icon').textContent = '🌙';
     }
     currentTheme = theme;
 }
 
 let currentTheme = 'dark';
-
-// Setup theme toggle
-function setupThemeToggle() {
-    const themeToggle = document.getElementById('themeToggle');
-    themeToggle.addEventListener('click', () => {
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        setTheme(newTheme);
-    });
-}
 
 // Main function to render all portfolio sections
 function renderPortfolio() {
