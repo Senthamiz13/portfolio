@@ -240,6 +240,12 @@ const portfolioConfig = {
     // Showcase Projects (Hardware & IoT)
     breadthProjects: [
         {
+            title: "TVS Connect Reverse Engineering - Apache RTR 310 BLE Protocol",
+            description: "Reverse engineered the TVS Connect Android app to decode its proprietary BLE protocol for the Apache RTR 310 motorcycle. No public API or documentation existed — this work enabled building a custom iOS/Android companion app with full bike telemetry (speed, RPM, gear, fuel, navigation, music control, call alerts) and rider personalization features.",
+            technologies: ["APK Decompilation (Apktool)", "BLE GATT Protocol", "Android HCI Snoop", "nRF Connect", "Python (bleak)", "Reverse Engineering"],
+            link: "https://github.com/Senthamiz13/tvsconnect"
+        },
+        {
             title: "CovidShield - Smart Safety Automation System",
             description: "An Android-based IoT system that automates COVID-19 safety protocols using computer vision and hardware integration. Performs real-time mask detection using TensorFlow Lite, triggers temperature checks via USB UART, and enables contactless sanitization and automated access control using a state-driven workflow.",
             technologies: ["Android (Kotlin)", "TensorFlow Lite", "CameraX", "USB UART", "Arduino", "Computer Vision", "State Machine"],
